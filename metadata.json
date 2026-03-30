@@ -1,0 +1,7 @@
+{
+  "name": "AI-First OS",
+  "description": "A local-first AI operating system architecture prototype featuring eBPF orchestration, WASM sandboxing, and semantic file systems.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
